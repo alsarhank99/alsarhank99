@@ -2,7 +2,7 @@
 
 Ich suche eine **Junior-Stelle in der IT in Wien und Umgebung**.
 
-HTL-Abschluss in Elektronik und Technischer Informatik (HTL Wien West, 2020). Zwei Jahre Datenarbeit im DevOps-Scrum-Team der Universität Wien (Oracle, Data Warehouse, SAP BW), Danach: Helpdesk bei DAT Austria, IT-Support bei Amaris und IT-Applikations- und Benutzerbetreuung am Zentralen Informatikdienst (ZID) der Universität Wien. Kurs CompTIA Security+ am WIFI Wien.
+HTL-Abschluss in Elektronik und Technischer Informatik (HTL Wien West, 2020). Zwei Jahre Datenarbeit im DevOps-Scrum-Team der Universität Wien (Oracle, Data Warehouse, SAP BW). Danach: Helpdesk bei DAT Austria, IT-Support bei Amaris und IT-Applikations- und Benutzerbetreuung am Zentralen Informatikdienst (ZID) der Universität Wien. Kurs CompTIA Security+ am WIFI Wien.
 
 #### Fallstudie
 
