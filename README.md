@@ -2,20 +2,20 @@
 
 Ich suche eine **Junior-Stelle in der IT in Wien und Umgebung**.
 
-HTL-Abschluss in Elektronik und Technischer Informatik (HTL Wien West, 2020). Zwei Jahre Datenarbeit im DevOps-Scrum-Team der Universität Wien (Oracle, Data Warehouse, SAP BW), danach IT-Support und Benutzerbetreuung bei DAT Austria, Amaris und der Universität Wien. Kurs CompTIA Security+ am WIFI Wien.
+HTL-Abschluss in Elektronik und Technischer Informatik (HTL Wien West, 2020). Zwei Jahre Datenarbeit im DevOps-Scrum-Team der Universität Wien (Oracle, Data Warehouse, SAP BW), Danach: Helpdesk bei DAT Austria, IT-Support bei Amaris und IT-Applikations- und Benutzerbetreuung am Zentralen Informatikdienst (ZID) der Universität Wien. Kurs CompTIA Security+ am WIFI Wien.
 
 #### Fallstudie
 
-**[Veridian Pizza Málaga](https://veridianpizza.es)**: Zweisprachige Webseite (ES/EN) einer Pizzeria mit Warenkorb, Online-Bestellung zur Abholung und Kartenzahlung, mit KI-Unterstützung gebaut. Im echten Betrieb.
+**Veridian Pizza Málaga**: Bestellseite einer Pizzeria in Málaga, mit KI-Unterstützung gebaut. [veridianpizza.es](https://veridianpizza.es)
 
-#### In Arbeit
+#### Projekte
 
-| Projekt | Was es zeigt | Technik |
-| --- | --- | --- |
-| Persönliche Website | Webdesign, Barrierefreiheit, sauberes HTML/CSS | HTML, CSS, JavaScript |
-| Helpdesk-App | Web-App mit Datenbank, Login, Rollen, Tests | Python, PostgreSQL |
-| Datenpipeline mit KPI-Dashboard | Datenextraktion, Data Warehouse, Datenqualität | Python, SQL |
-| KI-Support-Assistent | KI sinnvoll in einen Support-Ablauf einbauen | Python, KI-API |
+| Projekt | Was es zeigen soll | Technik | Status |
+| --- | --- | --- | --- |
+| Persönliche Website | Webdesign, Barrierefreiheit, sauberes HTML/CSS | HTML, CSS, JavaScript | in Arbeit |
+| Helpdesk-App | Web-App mit Datenbank, Login, Rollen, Tests | Python, PostgreSQL | geplant |
+| Datenpipeline mit KPI-Dashboard | Datenextraktion, Data Warehouse, Datenqualität | Python, SQL | geplant |
+| KI-Support-Assistent | KI sinnvoll in einen Support-Ablauf einbauen | Python, KI-API | geplant |
 
 #### Wie ich arbeite
 
@@ -27,4 +27,4 @@ SQL · Oracle · SAP BW · Python · Git · Jira · Active Directory
 
 #### Kontakt
 
-[LinkedIn-Link]
+E-Mail: [alsarhan.k99@gmail.com](mailto:alsarhan.k99@gmail.com)
